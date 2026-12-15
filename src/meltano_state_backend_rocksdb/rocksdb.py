@@ -33,7 +33,7 @@ class RocksDBStateStoreManager(StateStoreManager):
     @property
     @override
     def label(self) -> str:
-        return "On-disk RocksDB key-value store"
+        return "On-disk RocksDB key-value store"  # pragma: no cover
 
     def __init__(
         self,
