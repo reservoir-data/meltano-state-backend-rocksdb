@@ -80,7 +80,6 @@ meltano = { git = "https://github.com/meltano/meltano.git" }
 required-version = ">=0.17"
 line-length = 88
 preview = true
-prerelease = "allow"
 [tool.ruff.lint]
 select = [
   "A",    # flake8-builtins
