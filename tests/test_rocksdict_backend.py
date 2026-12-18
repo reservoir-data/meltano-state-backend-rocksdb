@@ -25,7 +25,7 @@ def project(tmp_path: Path) -> Project:
         path,
         ignore=shutil.ignore_patterns(".meltano/**"),
     )
-    return Project.find(path.resolve())  # type: ignore[no-any-return]
+    return Project.find(path.resolve())  # mypy: ignore[no-any-return]
 
 
 def test_state_store(tmp_path: Path) -> None:

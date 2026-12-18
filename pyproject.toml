@@ -62,8 +62,8 @@ testing = [
   "pytest-github-actions-annotate-failures>=0.4",
 ]
 typing = [
-  "mypy>=1",
-  "ty>=0.0.1a20",
+  "mypy>=2.5",
+  "ty>=1.5",
 ]
 
 [tool.hatch.version]
@@ -71,13 +71,13 @@ source = "vcs"
 fallback = "0.1.0.dev0"
 
 [tool.uv]
-required-version = ">=0.13"
+required-version = ">=0.14"
 prerelease = "allow"
 [tool.uv.sources]
 meltano = { git = "https://github.com/meltano/meltano.git" }
 
 [tool.ruff]
-required-version = ">=0.17"
+required-version = ">=0.17.8"
 line-length = 88
 preview = true
 [tool.ruff.lint]
