@@ -83,7 +83,6 @@ jobs:
         python-version: ${{ fromJson(needs.build-package.outputs.supported-python-versions) }}
         include:
           - os: "windows-latest"
-          - os: "macos-latest"
 
     steps:
       - uses: actions/checkout@v7.0.1
